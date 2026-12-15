@@ -87,7 +87,13 @@ This project is a Python-based **Student Learning Portal** system that demonstra
 OOP1_Assignment/
 ├── student_portal.py    # Main program file
 ├── README.md           # This documentation
-└── screenshots/        # Program execution screenshots (to be added)
+├── sample_output.txt   # Program execution output
+└── screenshots/        # Program execution and code screenshots
+    ├── Screenshot (135).png
+    ├── Screenshot (136).png
+    ├── Screenshot (137).png
+    ├── Screenshot (138).png
+    └── Screenshot (139).png
 ```
 
 ## How to Run
@@ -114,6 +120,8 @@ The program will:
 4. Display all courses with enrollment status
 5. Show portal statistics using class methods
 6. Demonstrate dictionary lookup functionality
+
+**See `sample_output.txt` or the screenshots in the `screenshots/` folder for full program output.**
 
 ## Assignment Requirements Checklist
 
