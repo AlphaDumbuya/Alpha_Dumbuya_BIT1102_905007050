@@ -99,7 +99,7 @@ class Student:
         Returns:
             Student: A new Student instance with sample data
         """
-        return cls(student_id, "Sample Student", 20, "alphadumbuya7@gmail.com")
+        return cls(student_id, "Sample Student", 20, "sample@example.com")
 
 
 class Course:
@@ -278,9 +278,9 @@ def main():
     portal = StudentPortal()
     
     # Create students
-    student1 = Student("S001", "Alice Johnson", 20, "alphadumbuya7@gmail.com")
-    student2 = Student("S002", "Bob Smith", 22, "alphadumbuya7@gmail.com")
-    student3 = Student("S003", "Carol Williams", 19, "alphadumbuya7@gmail.com")
+    student1 = Student("S001", "Alice Johnson", 20, "alice.j@example.com")
+    student2 = Student("S002", "Bob Smith", 22, "bob.smith@example.com")
+    student3 = Student("S003", "Carol Williams", 19, "carol.w@example.com")
     
     # Add students to portal (using dictionary)
     portal.add_student(student1)
