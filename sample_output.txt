@@ -1,0 +1,89 @@
+==================================================
+STUDENT LEARNING PORTAL SYSTEM
+Following Digital Public Goods Standards
+==================================================
+Student Alice Johnson added to portal
+Student Bob Smith added to portal
+Student Carol Williams added to portal
+Course Introduction to Python added to portal
+Course Object-Oriented Programming added to portal
+
+--- Enrollment Process ---
+Alice Johnson enrolled in Introduction to Python
+Bob Smith enrolled in Introduction to Python
+Course Introduction to Python is full!
+Alice Johnson enrolled in Object-Oriented Programming
+Carol Williams enrolled in Object-Oriented Programming
+
+==================================================
+ALL STUDENTS IN PORTAL
+==================================================
+
+--- Student Information ---
+ID: S001
+Name: Alice Johnson
+Age: 20
+Email: a*****j@example.com
+Courses Enrolled: Introduction to Python, Object-Oriented Programming
+
+--- Student Information ---
+ID: S002
+Name: Bob Smith
+Age: 22
+Email: b*******h@example.com
+Courses Enrolled: Introduction to Python
+
+--- Student Information ---
+ID: S003
+Name: Carol Williams
+Age: 19
+Email: c*****w@example.com
+Courses Enrolled: Object-Oriented Programming
+
+==================================================
+ALL COURSES IN PORTAL
+==================================================
+
+--- Course Information ---
+Course ID: C101
+Course Name: Introduction to Python
+Instructor: Dr. Brown
+Enrolled Students: 2/2
+Student List:
+  - Alice Johnson (ID: S001)
+  - Bob Smith (ID: S002)
+
+--- Course Information ---
+Course ID: C102
+Course Name: Object-Oriented Programming
+Instructor: Prof. Davis
+Enrolled Students: 2/3
+Student List:
+  - Alice Johnson (ID: S001)
+  - Carol Williams (ID: S003)
+
+==================================================
+PORTAL STATISTICS
+==================================================
+Total Students: 3
+Total Courses: 2
+Students in Database: 3
+Courses in Database: 2
+
+--- Finding Student by ID ---
+
+--- Student Information ---
+ID: S002
+Name: Bob Smith
+Age: 22
+Email: b*******h@example.com
+Courses Enrolled: Introduction to Python
+
+--- Using Class Method ---
+
+--- Student Information ---
+ID: S999
+Name: Sample Student
+Age: 20
+Email: s****e@example.com
+Courses Enrolled: None
