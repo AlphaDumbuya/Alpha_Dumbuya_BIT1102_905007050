@@ -23,21 +23,21 @@ ALL STUDENTS IN PORTAL
 ID: S001
 Name: Alice Johnson
 Age: 20
-Email: a*****j@example.com
+Email: a***********7@gmail.com
 Courses Enrolled: Introduction to Python, Object-Oriented Programming
 
 --- Student Information ---
 ID: S002
 Name: Bob Smith
 Age: 22
-Email: b*******h@example.com
+Email: a***********7@gmail.com
 Courses Enrolled: Introduction to Python
 
 --- Student Information ---
 ID: S003
 Name: Carol Williams
 Age: 19
-Email: c*****w@example.com
+Email: a***********7@gmail.com
 Courses Enrolled: Object-Oriented Programming
 
 ==================================================
@@ -76,7 +76,7 @@ Courses in Database: 2
 ID: S002
 Name: Bob Smith
 Age: 22
-Email: b*******h@example.com
+Email: a***********7@gmail.com
 Courses Enrolled: Introduction to Python
 
 --- Using Class Method ---
@@ -85,5 +85,5 @@ Courses Enrolled: Introduction to Python
 ID: S999
 Name: Sample Student
 Age: 20
-Email: s****e@example.com
+Email: a***********7@gmail.com
 Courses Enrolled: None
